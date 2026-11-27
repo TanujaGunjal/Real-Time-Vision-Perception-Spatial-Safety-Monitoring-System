@@ -1,0 +1,10 @@
+# ByteTrack configuration for Ultralytics YOLO tracking
+# Reference: https://docs.ultralytics.com/modes/track/
+
+tracker_type: bytetrack
+track_high_thresh: 0.45   # Threshold for first-stage association
+track_low_thresh: 0.1     # Threshold for second-stage association
+new_track_thresh: 0.55    # Threshold to initialize a new track
+track_buffer: 30          # Frames to keep lost tracks alive before removal
+match_thresh: 0.8         # IoU matching threshold
+fuse_score: True          # Fuse detection confidence with IoU distance

@@ -1,0 +1,9 @@
+# Real-Time Vision Perception & Spatial Safety Monitoring (Windows)
+# Install with: pip install -r requirements.txt
+# Tested on Windows 10/11 with Python 3.12
+
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+lap>=0.5.12
+PyYAML>=6.0
